@@ -1,0 +1,5 @@
+swin_transformer_Leukemia.pth
+*.tmp
+__pycache__/
+.idea/
+.vscode/

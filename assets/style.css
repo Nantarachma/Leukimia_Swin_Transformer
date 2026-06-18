@@ -1,0 +1,413 @@
+/* =========================
+   IMPORT FONT
+========================= */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+    font-family: 'Inter', sans-serif;
+}
+
+/* =========================
+   HIDE STREAMLIT DEFAULT
+========================= */
+#MainMenu,
+footer,
+header {
+    visibility: hidden;
+}
+
+/* =========================
+   MAIN APP
+========================= */
+.stApp {
+    background: linear-gradient(135deg, #f4f7fb 0%, #eef3f8 100%);
+    color: #111827;
+}
+
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+}
+
+/* =========================
+   HEADER
+========================= */
+.header-container {
+    background: #ffffff;
+    padding: 35px 30px;
+    border-radius: 24px;
+    text-align: center;
+    margin-bottom: 30px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.header-title {
+    font-size: 36px;
+    font-weight: 800;
+    color: #1e3a8a;
+    margin-bottom: 10px;
+}
+
+.header-subtitle {
+    font-size: 16px;
+    color: #475569;
+    margin-bottom: 18px;
+}
+
+.header-badge {
+    display: inline-block;
+    background: #dbeafe;
+    color: #1d4ed8;
+    padding: 8px 18px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+/* =========================
+   SECTION TITLE
+========================= */
+.section-title {
+    font-size: 24px;
+    font-weight: 800;
+    color: #111827;
+    margin-bottom: 5px;
+}
+
+.section-subtitle {
+    font-size: 14px;
+    color: #64748b;
+    margin-bottom: 16px;
+}
+
+/* =========================
+   CARD TITLE
+========================= */
+.card-title {
+    font-size: 22px;
+    font-weight: 800;
+    color: #111827;
+    margin-bottom: 5px;
+}
+
+.card-subtitle {
+    font-size: 14px;
+    color: #64748b;
+    margin-bottom: 16px;
+}
+
+/* =========================
+   FILE INFO
+========================= */
+.file-info-box {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 18px;
+    padding: 18px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.04);
+}
+
+.file-info-label {
+    font-size: 12px;
+    font-weight: 800;
+    color: #64748b;
+    margin-top: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.file-info-label:first-child {
+    margin-top: 0;
+}
+
+.file-info-value {
+    font-size: 15px;
+    font-weight: 700;
+    color: #111827;
+    margin-top: 3px;
+    word-break: break-word;
+}
+
+/* =========================
+   BUTTON
+========================= */
+.stButton > button {
+    width: 100%;
+    background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+    color: white !important;
+    border: none;
+    border-radius: 16px;
+    padding: 14px 18px;
+    font-size: 16px;
+    font-weight: 800;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 20px rgba(37,99,235,0.3);
+}
+
+.stButton > button:hover {
+    transform: translateY(-2px);
+    background: linear-gradient(135deg, #1d4ed8 0%, #1e40af 100%);
+    color: white !important;
+}
+
+.stButton > button:disabled {
+    background: #cbd5e1 !important;
+    color: #64748b !important;
+    box-shadow: none;
+    transform: none;
+}
+
+/* =========================
+   UPLOADER
+========================= */
+[data-testid="stFileUploader"] {
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 15px;
+    border: 2px dashed #cbd5e1;
+}
+
+[data-testid="stFileUploader"] * {
+    color: #111827 !important;
+}
+
+/* =========================
+   IMAGE
+========================= */
+img {
+    border-radius: 18px !important;
+}
+
+/* =========================
+   RESULT CARD
+========================= */
+.result-card {
+    background: #ffffff;
+    border-radius: 24px;
+    padding: 28px;
+    margin-top: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.result-header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.result-title {
+    font-size: 34px;
+    font-weight: 800;
+    color: #111827;
+}
+
+.result-subtitle {
+    font-size: 15px;
+    color: #64748b;
+    margin-top: 6px;
+}
+
+/* =========================
+   PREDICTION BADGE
+========================= */
+.prediction-badge {
+    padding: 28px;
+    border-radius: 22px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.prediction-badge.cll {
+    background: #fee2e2;
+    border: 2px solid #fca5a5;
+}
+
+.prediction-badge.normal {
+    background: #dcfce7;
+    border: 2px solid #86efac;
+}
+
+.prediction-label {
+    font-size: 15px;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.prediction-label.cll {
+    color: #dc2626;
+}
+
+.prediction-label.normal {
+    color: #16a34a;
+}
+
+.prediction-value {
+    font-size: 40px;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.prediction-value.cll {
+    color: #991b1b;
+}
+
+.prediction-value.normal {
+    color: #166534;
+}
+
+.prediction-value.small-text {
+    font-size: 28px;
+}
+
+.prediction-confidence {
+    font-size: 16px;
+    font-weight: 600;
+    color: #374151;
+}
+
+/* =========================
+   PROBABILITY BAR
+========================= */
+.prob-container {
+    margin-top: 25px;
+}
+
+.prob-row {
+    margin-bottom: 20px;
+}
+
+.prob-header {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 8px;
+}
+
+.prob-name {
+    font-size: 14px;
+    font-weight: 700;
+    color: #374151;
+}
+
+.prob-percent {
+    font-size: 14px;
+    font-weight: 800;
+    color: #111827;
+}
+
+.prob-bar-bg {
+    width: 100%;
+    height: 14px;
+    background: #e5e7eb;
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.prob-bar-fill {
+    height: 100%;
+    border-radius: 999px;
+    transition: width 0.6s ease;
+}
+
+.prob-bar-fill.cll {
+    background: linear-gradient(90deg, #ef4444, #dc2626);
+}
+
+.prob-bar-fill.normal {
+    background: linear-gradient(90deg, #22c55e, #16a34a);
+}
+
+/* =========================
+   INFO BOX
+========================= */
+.info-box {
+    background: #eff6ff;
+    border-left: 5px solid #2563eb;
+    padding: 18px;
+    border-radius: 14px;
+    color: #1e3a8a;
+    font-size: 15px;
+    line-height: 1.7;
+    margin-top: 10px;
+}
+
+.danger-info {
+    background: #fef2f2;
+    border-left: 5px solid #dc2626;
+    color: #991b1b;
+}
+
+.disclaimer-box {
+    background: #fffbeb;
+    border-left: 5px solid #f59e0b;
+    color: #92400e;
+}
+
+/* =========================
+   METRIC
+========================= */
+[data-testid="stMetric"] {
+    background: #ffffff;
+    padding: 16px;
+    border-radius: 16px;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.04);
+}
+
+[data-testid="stMetric"] * {
+    color: #111827 !important;
+}
+
+/* =========================
+   SPINNER / TEXT
+========================= */
+.stMarkdown,
+.stText,
+p,
+span,
+label {
+    color: #111827;
+}
+
+/* =========================
+   FOOTER
+========================= */
+.footer {
+    margin-top: 40px;
+    text-align: center;
+    font-size: 14px;
+    color: #64748b;
+    padding-bottom: 20px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+    .header-title {
+        font-size: 28px;
+    }
+
+    .header-container {
+        padding: 26px 20px;
+    }
+
+    .section-title {
+        font-size: 21px;
+    }
+
+    .result-title {
+        font-size: 28px;
+    }
+
+    .prediction-value {
+        font-size: 32px;
+    }
+
+    .prediction-value.small-text {
+        font-size: 22px;
+    }
+
+    .result-card {
+        padding: 20px;
+    }
+}
